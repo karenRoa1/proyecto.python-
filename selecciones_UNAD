@@ -3,6 +3,22 @@
 # PROGRAMA:Fundamentos de programación 
 # CENTRO DE FORMACIÓN: Universidad Nacional Abierta y a Distancia - Escuela de Ciencias Básicas, Tecnología e Ingeniería -  (ECBTI)
 
+# TABLA DE REQUERIMIENTOS - PROBLEMA 3
+
+requerimientos = [
+    ["R1", "Crear matriz con 5 artículos [Código, Nombre, Stock actual, Stock mínimo]", "Funcional"],
+    ["R2", "Implementar función que determine cantidad exacta a pedir", "Funcional"],
+    ["R3", "Si stock actual < stock mínimo, cantidad = mínimo - actual", "Lógica de negocio"],
+    ["R4", "Si stock actual >= stock mínimo, cantidad = 0", "Lógica de negocio"],
+    ["R5", "Mostrar nombre del artículo y cantidad exacta a solicitar", "Salida"],
+]
+
+print("TABLA DE REQUERIMIENTOS")
+print("ID | Requerimiento | Tipo")
+print("-" * 70)
+for req in requerimientos:
+    print(f"{req[0]} | {req[1]} | {req[2]}")
+
 
 # Matriz: [Código del artículo, Nombre del artículo, Stock actual, Stock mínimo requerido]
 inventario = [
