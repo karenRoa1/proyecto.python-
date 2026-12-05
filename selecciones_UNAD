@@ -1,0 +1,34 @@
+# NOMBRE: Karen Alexandra Roa Mosquera 
+# GRUPO: 2204
+# PROGRAMA:Fundamentos de programación 
+# CENTRO DE FORMACIÓN: Universidad Nacional Abierta y a Distancia - Escuela de Ciencias Básicas, Tecnología e Ingeniería -  (ECBTI)
+
+
+# Matriz: [Código del artículo, Nombre del artículo, Stock actual, Stock mínimo requerido]
+inventario = [
+    ["A001", "Cuaderno", 5, 10],
+    ["A002", "Lápiz", 25, 20],
+    ["A003", "Borrador", 3, 8],
+    ["A004", "Regla", 12, 12],
+    ["A005", "Esfero", 0, 15],
+    ["A006", "Carpeta", 7, 7],
+]
+
+# Módulo / Función: determina la cantidad exacta a pedir para cada artículo
+def cantidad_a_pedir(stock_actual, stock_minimo):
+    if stock_actual < stock_minimo:
+        return stock_minimo - stock_actual
+    else:
+        return 0
+
+# Programa principal
+print("=== ARTÍCULOS QUE NECESITAN REABASTECIMIENTO ===")
+print("-" * 50)
+
+for articulo in inventario:
+    codigo, nombre, stock_actual, stock_minimo = articulo
+    cantidad = cantidad_a_pedir(stock_actual, stock_minimo)
+    print(f"{nombre} - Cantidad a pedir: {cantidad}")
+
+print("-" * 50)
+print("Fin del programa.")
